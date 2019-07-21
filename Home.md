@@ -12,29 +12,29 @@ Designed to protect your Internet traffic.
 
 ## 3 Shadowsocks 设置使用教程
 
-[1] [微软 Windows 使用 Shadowsocks 设置教程](windows.md)
+[1] [微软 Windows 使用 Shadowsocks 设置教程](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/windows.md)
 
-[2] [安卓 Android 使用 Shadowsocks 设置教程](Android.md)
+[2] [安卓 Android 使用 Shadowsocks 设置教程](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/Android.md)
 
-[3] [苹果 iOS 使用 Shadowsocks 设置教程](ios.md)
+[3] [苹果 iOS 使用 Shadowsocks 设置教程](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/ios.md)
 
-[4] [苹果 macOS 使用 Shadowsocks 设置教程](mac.md)
+[4] [苹果 macOS 使用 Shadowsocks 设置教程](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/mac.md)
 
-[5] [Linux 使用 Shadowsocks 设置教程](linux.md)
+[5] [Linux 使用 Shadowsocks 设置教程](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/linux.md)
 
-[6] [Shadowsocks 各平台设备客户端软件备用下载地址](download.md)
+[6] [Shadowsocks 各平台设备客户端软件备用下载地址](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/download.md)
 
 ## 4 APPLE ID 苹果美区账号免费账号共享
 
-[1] [APPLE ID 美区苹果账号  点击获取](appleid.md)  [  注意：请勿登录iCloud！ ]
+[1] [APPLE ID 美区苹果账号  点击获取](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/appleid.md)  [  注意：请勿登录iCloud！ ]
 
-[2] [如何注册美区APPLE ID的终极指南](apple-id.md)
+[2] [如何注册美区APPLE ID的终极指南](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/apple-id.md)
 
 ## 5 Shadowsocks 免费节点共享
 
-[1] [SS/ShadowsocksR 免费节点  点击获取](ss.md) 
+[1] [SS/ShadowsocksR 免费节点  点击获取](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/ss.md) 
 
-[2] [欢迎无偿提供SS/SSR服务器节点](ad.md) 
+[2] [欢迎无偿提供SS/SSR服务器节点](https://github.com/Shadowsocks-Help/Shadowsocks/blob/master/ad.md) 
 
 ## 6 申明
 
